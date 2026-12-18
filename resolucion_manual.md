@@ -21,7 +21,17 @@ Cada regla tiene una sola condición, así que su grado de activación es el gra
 | c) | doraditas = 0,5 | temperatura baja | baja recortada a 0,5 |
 ## Fase 3: agregación
 
-(pendiente)
+La salida agregada es el máximo, en cada temperatura, de las tres curvas recortadas.
+
+| Tramo (°C) | μ agregada |
+|---|---|
+| 150 a 155 | (x − 150)/10 |
+| 155 a 215 | 0,5 |
+| 215 a 220 | (x − 210)/10 |
+| 220 a 240 | 1 |
+| 240 a 250 | (250 − x)/10 |
+
+![Agregación](graficas/agregacion.png)
 
 ## Fase 4: desdifusificación
 
