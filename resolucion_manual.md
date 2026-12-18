@@ -12,8 +12,13 @@ Entrada: índice cromático = 6.
 
 ## Fase 2: inferencia
 
-(pendiente)
+Cada regla tiene una sola condición, así que su grado de activación es el grado de pertenencia de la condición. La temperatura de la conclusión se recorta a ese grado: min(activación, μ).
 
+| Regla | Condición (grado) | Conclusión | Recorte |
+|---|---|---|---|
+| a) | un poco crudas = 0,5 | temperatura media | media recortada a 0,5 |
+| b) | medio hechas = 1 | temperatura alta | alta recortada a 1 (sin cambios) |
+| c) | doraditas = 0,5 | temperatura baja | baja recortada a 0,5 |
 ## Fase 3: agregación
 
 (pendiente)
