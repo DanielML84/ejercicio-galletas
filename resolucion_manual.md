@@ -35,4 +35,31 @@ La salida agregada es el máximo, en cada temperatura, de las tres curvas recort
 
 ## Fase 4: desdifusificación
 
-(pendiente)
+### Media de los máximos
+
+El máximo de la curva agregada es 1 y se alcanza entre 220 y 240 °C.
+
+T = (220 + 240) / 2 = **230 °C**
+
+### Centro de gravedad
+
+Se divide el área bajo la curva agregada en 6 trozos:
+
+| Trozo | Forma | Área | Centro x | Área × x |
+|---|---|---|---|---|
+| A: 150 a 155 | triángulo, altura 0,5 | 1,25 | 153,333 | 191,667 |
+| B: 155 a 215 | rectángulo, altura 0,5 | 30 | 185 | 5550 |
+| C: 215 a 220 (parte baja) | rectángulo, altura 0,5 | 2,5 | 217,5 | 543,75 |
+| D: 215 a 220 (parte alta) | triángulo, altura 0,5 | 1,25 | 218,333 | 272,917 |
+| E: 220 a 240 | rectángulo, altura 1 | 20 | 230 | 4600 |
+| F: 240 a 250 | triángulo, altura 1 | 5 | 243,333 | 1216,667 |
+| **Total** | | **60** | | **12375** |
+
+Centroide = 12375 / 60 = **206,25 °C**
+
+## Resultados
+
+| Método | Temperatura |
+|---|---|
+| Media de los máximos | 230 °C |
+| Centro de gravedad | 206,25 °C |
